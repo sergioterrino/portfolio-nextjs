@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const SliderTechnologies = ({ data }: { data: any[] }) => {
+const SliderTechnologies = ({ data, title, eyebrow }: { data: any[]; title: string; eyebrow: string }) => {
   const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
@@ -20,36 +20,14 @@ const SliderTechnologies = ({ data }: { data: any[] }) => {
   return (
     <>
       <style>{`
-        @keyframes float {
-          0%, 100% {
-            transform: translateY(0px);
-          }
-          50% {
-            transform: translateY(-8px);
-          }
-        }
-
-        @keyframes glow-pulse {
-          0%, 100% {
-            box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 
-                        0 0 40px rgba(139, 92, 246, 0.1),
-                        inset 0 0 20px rgba(139, 92, 246, 0.05);
-          }
-          50% {
-            box-shadow: 0 0 30px rgba(139, 92, 246, 0.6), 
-                        0 0 60px rgba(139, 92, 246, 0.3),
-                        inset 0 0 20px rgba(139, 92, 246, 0.1);
-          }
-        }
-
         .skill-card {
           position: relative;
-          background: linear-gradient(135deg, rgba(65, 47, 123, 0.2) 0%, rgba(89, 65, 169, 0.15) 100%);
-          border: 1px solid rgba(139, 92, 246, 0.2);
-          border-radius: 16px;
-          padding: 24px;
-          cursor: pointer;
-          transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+          min-height: 160px;
+          background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035));
+          border: 1px solid rgba(255, 255, 255, 0.11);
+          border-radius: 18px;
+          padding: 20px;
+          transition: all 0.25s ease;
           display: flex;
           flex-direction: column;
           align-items: center;
@@ -57,53 +35,48 @@ const SliderTechnologies = ({ data }: { data: any[] }) => {
           gap: 12px;
           overflow: hidden;
           backdrop-filter: blur(10px);
-          animation: float 3s ease-in-out infinite;
+          box-shadow: 0 18px 50px rgba(7, 5, 24, 0.18);
         }
 
         .skill-card:hover {
-          transform: translateY(-12px) scale(1.08) rotateX(8deg) rotateY(2deg);
-          background: linear-gradient(135deg, rgba(89, 65, 169, 0.4) 0%, rgba(139, 92, 246, 0.3) 100%);
-          border-color: rgba(139, 92, 246, 0.6);
-          animation: glow-pulse 2s ease-in-out infinite;
+          transform: translateY(-6px);
+          background: linear-gradient(145deg, rgba(245, 116, 28, 0.16), rgba(255, 255, 255, 0.055));
+          border-color: rgba(245, 116, 28, 0.45);
+          box-shadow: 0 22px 60px rgba(7, 5, 24, 0.28);
         }
 
         .skill-image {
-          transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-          filter: drop-shadow(0 0 8px rgba(139, 92, 246, 0.3));
+          transition: all 0.25s ease;
+          filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.24));
         }
 
         .skill-card:hover .skill-image {
-          filter: drop-shadow(0 0 20px rgba(139, 92, 246, 0.8)) 
-                  drop-shadow(0 0 40px rgba(139, 92, 246, 0.4));
-          transform: scale(1.15) rotate(-5deg);
+          transform: scale(1.08);
         }
 
         .skill-title {
-          font-size: 0.95rem;
-          font-weight: 600;
-          color: rgba(255, 255, 255, 0.7);
+          font-size: 0.9rem;
+          font-weight: 700;
+          color: rgba(255, 255, 255, 0.82);
           text-align: center;
-          transition: all 0.4s ease;
-          text-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+          transition: all 0.25s ease;
         }
 
         .skill-card:hover .skill-title {
-          color: rgba(255, 255, 255, 1);
-          text-shadow: 0 0 20px rgba(139, 92, 246, 0.8),
-                       0 0 40px rgba(139, 92, 246, 0.4);
+          color: #fff;
         }
 
         .skills-grid {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-          gap: 24px;
+          grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+          gap: 16px;
           width: 100%;
           max-width: 1200px;
         }
 
         @media (max-width: 768px) {
           .skills-grid {
-            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 16px;
           }
 
@@ -113,7 +86,13 @@ const SliderTechnologies = ({ data }: { data: any[] }) => {
         }
       `}</style>
 
-      <div className="w-full flex justify-center">
+      <div className="w-full">
+        <div className="mb-5 flex items-end justify-between gap-4">
+          <div>
+            <p className="mb-1 text-xs font-bold tracking-[0.22em] uppercase text-secondary">{eyebrow}</p>
+            <h2 className="text-xl font-bold md:text-2xl">{title}</h2>
+          </div>
+        </div>
         <div className="skills-grid">
           {data.map((item, index) => (
             <div key={index} className="skill-card">

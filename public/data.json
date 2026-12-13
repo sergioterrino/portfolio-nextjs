@@ -19,10 +19,13 @@
       "description": [
         "Desarrollo de proyectos de gestión y analítica de datos en Google Cloud.",
         "Diseño de soluciones data-driven que optimizan procesos de negocio.",
-        "Apoyo en la toma de decisiones estratégicas mediante análisis avanzado.",
+        "Desarrollo y automatización de procesos con Python.",
+        "Orquestación de workflows mediante Apache Airflow.",
+        "Procesamiento e integración de datos con Dataflow y Java.",
+        "Participación en iniciativas de integración de datos entre sistemas y aplicaciones.",
+        "Soluciones orientadas a mejorar la disponibilidad y el aprovechamiento de los datos.",
         "Integración de capacidades de Inteligencia Artificial.",
-        "Aceleración de la transformación digital en el sector financiero.",
-        "Tecnologías: Python, Apache Airflow, Google Cloud"
+        "Tecnologías: Python · Apache Airflow · Google Cloud Platform · Dataflow"
       ],
       "date": "03/25 - NOW"
     },
@@ -31,12 +34,14 @@
       "title": "Backend Developer",
       "subtitle": "Ayesa",
       "description": [
-        "Desarrollo desde 0 de una aplicación web para la Consejería de Fomento.",
-        "Creación de distintos microservicios para gestionar un MDM.",
-        "Integración de Apache Kafka para comunicar varios microservicios.",
-        "Creación y gestión de la base de datos con MongoDB e implementación con Springboot.",
-        "Desarrollo de APIs y scripts con Python.",
-        "Metodología SCRUM."
+        "Desarrollo de soluciones backend y aplicaciones web, participando en servicios, APIs y sistemas de integración.",
+        "Desarrollo desde cero de una aplicación web para la Consejería de Fomento.",
+        "Implementación de microservicios para la gestión de un sistema MDM.",
+        "Integración de Apache Kafka para la comunicación entre microservicios.",
+        "Desarrollo de servicios backend con Spring Boot y persistencia de datos en MongoDB.",
+        "Desarrollo de APIs y scripts de automatización con Python.",
+        "Trabajo en equipo mediante metodología Scrum y herramientas de control de versiones.",
+        "Tecnologías: Java · Spring Boot · Python · MongoDB · Apache Kafka · APIs REST · GitLab"
       ],
       "date": "07/24 - 03/25"
     },
@@ -65,31 +70,27 @@
     },
     {
       "id": 2,
-      "endCounter": 5,
-      "text": "Lenguajes de programación",
+      "endCounter": 6,
+      "text": "Lenguajes y tecnologías principales",
       "lineRight": true,
       "lineRightMobile": true
     },
     {
       "id": 3,
-      "endCounter": 10,
+      "endCounter": 8,
       "text": "Proyectos finalizados",
       "lineRight": true,
       "lineRightMobile": true
     },
     {
       "id": 4,
-      "endCounter": 8,
-      "text": "Frameworks",
+      "endCounter": 10,
+      "text": "Frameworks y plataformas",
       "lineRight": false,
       "lineRightMobile": false
     }
   ],
   "languages": [
-    {
-      "title": "Java",
-      "src": "/portfolio-nextjs/images/java.png"
-    },
     {
       "title": "Python",
       "src": "/portfolio-nextjs/images/python.png"
@@ -99,22 +100,50 @@
       "src": "/portfolio-nextjs/images/gcloud.png"
     },
     {
-      "title": "JavaScript",
-      "src": "/portfolio-nextjs/images/javascript.png"
+      "title": "Apache Airflow",
+      "src": "/portfolio-nextjs/images/airflow.png"
+    },
+    {
+      "title": "Java",
+      "src": "/portfolio-nextjs/images/java.png"
+    },
+    {
+      "title": "TypeScript",
+      "src": "/portfolio-nextjs/images/typescript.png"
     },
     {
       "title": "SQL",
       "src": "/portfolio-nextjs/images/sql.png"
     },
     {
-      "title": "TypeScript",
-      "src": "/portfolio-nextjs/images/typescript.png"
+      "title": "JavaScript",
+      "src": "/portfolio-nextjs/images/javascript.png"
     }
   ],
   "frameworks": [
     {
+      "title": "Google Cloud Dataflow",
+      "src": "/portfolio-nextjs/images/gcloud.png"
+    },
+    {
+      "title": "Apache Beam",
+      "src": "/portfolio-nextjs/images/apachebeam.png"
+    },
+    {
       "title": "SpringBoot",
       "src": "/portfolio-nextjs/images/springboot.png"
+    },
+    {
+      "title": "Next.js",
+      "src": "/portfolio-nextjs/images/nextjs.png"
+    },
+    {
+      "title": "React",
+      "src": "/portfolio-nextjs/images/react.png"
+    },
+    {
+      "title": "Django",
+      "src": "/portfolio-nextjs/images/django.svg"
     },
     {
       "title": "Angular",
@@ -128,14 +157,6 @@
       "title": "Apache Airflow",
       "src": "/portfolio-nextjs/images/airflow.png"
     },    
-    {
-      "title": "Apache Beam",
-      "src": "/portfolio-nextjs/images/apachebeam.png"
-    },
-    {
-      "title": "Django",
-      "src": "/portfolio-nextjs/images/django.svg"
-    },
     {
       "title": "TailwindCSS",
       "src": "/portfolio-nextjs/images/tailwindcss.png"
@@ -210,6 +231,24 @@
     }
   ],
   "portfolio": [
+    {
+      "id": 8,
+      "title": "GoldQ",
+      "description": "Plataforma para monetizar conocimiento: perfiles públicos, preguntas premium, respuestas garantizadas y cobros gestionados con Stripe.",
+      "logos": ["nextjs", "ts", "react", "tailwindcss"],
+      "image": "/portfolio-nextjs/images/projects/goldq-real.png",
+      "urlGithub": "",
+      "urlDemo": "https://goldq.vercel.app/"
+    },
+    {
+      "id": 7,
+      "title": "Politikeo 2026",
+      "description": "Test de afinidad política para elecciones generales: cuestionario sin registro, análisis por propuestas y consulta completa de candidaturas y temas.",
+      "logos": ["py", "fastapi", "tailwindcss"],
+      "image": "/portfolio-nextjs/images/projects/politikeo-real.png",
+      "urlGithub": "https://github.com/sergioterrino/sortingHat-politik",
+      "urlDemo": "https://politikeo-2026.vercel.app/"
+    },
     {
       "id": 6,
       "title": "Sorting Hat",

@@ -3,8 +3,6 @@
 
 import { useState, useEffect } from 'react';
 import Link from "next/link";
-import { ToastContainer, toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
 
 interface PortfolioBoxProps {
   data: {
@@ -50,7 +48,6 @@ const PortfolioBox = (props: PortfolioBoxProps) => {
       setTimeout(() => {
         setShowPopover(false); // Ocultar el popover después de 3 segundos
       }, 3000);
-      // toast.error("El repositorio de este proyecto es privado");
     }
   }
 
@@ -105,18 +102,6 @@ const PortfolioBox = (props: PortfolioBoxProps) => {
               Actualmente este proyecto es privado
             </div>
           )}
-
-          <ToastContainer
-            position="top-center"
-            autoClose={3000}
-            hideProgressBar={false}
-            newestOnTop={false}
-            closeOnClick
-            rtl={false}
-            pauseOnFocusLoss
-            draggable
-            pauseOnHover
-          />
 
           <Link
             href={urlDemo}
